@@ -1,0 +1,50 @@
+# Se copiază în depozitul de oferte ca .github/workflows/preturi-lidl.yml (vezi docs/PRETURI_RAFT.md).
+# Descarcă o dată pe zi (luni–vineri) lista „Prețurile la zi” de la Lidl și publică doar prețurile
+# alimentare în preturi-raft/lidl.json. Dacă prețurile nu s-au schimbat, nu face niciun commit.
+name: Prețuri de raft Lidl
+
+on:
+  schedule:
+    # Ora în UTC: 11:40 = 13:40 iarna / 14:40 vara (lunea Lidl actualizează după ora 12).
+    - cron: "40 11 * * 1-5"
+    # A doua încercare, dacă fișierul a apărut mai târziu.
+    - cron: "10 16 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preturi-lidl
+  cancel-in-progress: false
+
+jobs:
+  actualizeaza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalează cititorul de PDF
+        run: pip install "pypdf>=5,<8"
+
+      - name: Citește prețurile
+        run: |
+          mkdir -p preturi-raft
+          python scripts/preturi_lidl.py preturi-raft/lidl.json
+
+      - name: Publică (doar dacă s-a schimbat ceva)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add preturi-raft/lidl.json
+          if git diff --cached --quiet; then
+            echo "Prețurile nu s-au schimbat."
+          else
+            git commit -m "Prețuri de raft Lidl $(date -u +%F)"
+            git push
+          fi
