@@ -1,7 +1,7 @@
 {
 "format":1,
 "supermarketId":"lidl",
-"priceDate":"2026-12-18",
+"priceDate":"2026-12-21",
 "source":"Lidl România – Prețurile la zi (sortimentul permanent)",
 "sourceUrl":"https://www.lidl.ro/c/preturile-la-zi/s10019622",
 "prices":[
@@ -38,7 +38,7 @@
 "name":"Bio lamai plasa 500g",
 "size":"500g",
 "category":"Legume si Fructe",
-"priceBani":799
+"priceBani":549
 },
 {
 "id":"bc97b7721378",
@@ -59,7 +59,7 @@
 "name":"Clementine cu frunze",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":549
+"priceBani":799
 },
 {
 "id":"8e6ba97d8bf1",
@@ -87,7 +87,7 @@
 "name":"Lamai netratate dupa recoltare",
 "size":"500g",
 "category":"Legume si Fructe",
-"priceBani":499
+"priceBani":799
 },
 {
 "id":"4096d9710852",
@@ -115,21 +115,21 @@
 "name":"Mandarine 2,3 kg ladita",
 "size":"2,3kg",
 "category":"Legume si Fructe",
-"priceBani":1499
+"priceBani":1999
 },
 {
 "id":"2a6eb4a8c5d7",
 "name":"Mandarine plasa 1kg",
 "size":"1kg",
 "category":"Legume si Fructe",
-"priceBani":799
+"priceBani":549
 },
 {
 "id":"d93f148b09be",
 "name":"Pomelo",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":899
+"priceBani":539
 },
 {
 "id":"50514b8e5d2f",
@@ -143,7 +143,7 @@
 "name":"Portocale",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":429
+"priceBani":749
 },
 {
 "id":"6399c755213d",
@@ -157,7 +157,7 @@
 "name":"Portocale plasa 2kg",
 "size":"2kg",
 "category":"Legume si Fructe",
-"priceBani":1299
+"priceBani":849
 },
 {
 "id":"e60a4d61dc93",
@@ -192,7 +192,7 @@
 "name":"Gutui",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":899
+"priceBani":499
 },
 {
 "id":"4429aae222c4",
@@ -234,21 +234,21 @@
 "name":"Mere Granny Smith Platou",
 "size":"1kg",
 "category":"Legume si Fructe",
-"priceBani":899
+"priceBani":1199
 },
 {
 "id":"f65cb78789d0",
 "name":"Mere rosii kg",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":499
+"priceBani":349
 },
 {
 "id":"91934a237bba",
 "name":"Mere rosii Cosmic Crisp",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":999
+"priceBani":1549
 },
 {
 "id":"b8ae9dc4c802",
@@ -276,14 +276,14 @@
 "name":"Pere kg",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":899
+"priceBani":649
 },
 {
 "id":"ca3f1fc3b439",
 "name":"Pere rosii",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":1399
+"priceBani":1449
 },
 {
 "id":"f539d891bc9f",
@@ -300,8 +300,22 @@
 "priceBani":1499
 },
 {
+"id":"828930e078ac",
+"name":"Cirese",
+"size":"per kg",
+"category":"Legume si Fructe",
+"priceBani":9999
+},
+{
 "id":"2063c01a707c",
 "name":"Nectarine",
+"size":"per kg",
+"category":"Legume si Fructe",
+"priceBani":2899
+},
+{
+"id":"faeca43538fc",
+"name":"Piersici",
 "size":"per kg",
 "category":"Legume si Fructe",
 "priceBani":2999
@@ -311,7 +325,7 @@
 "name":"Prune",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":899
+"priceBani":599
 },
 {
 "id":"ee64365b632d",
@@ -325,7 +339,14 @@
 "name":"Struguri albi cu samburi",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":1129
+"priceBani":1199
+},
+{
+"id":"a4d7e529929a",
+"name":"Struguri albi f. samburi",
+"size":"1kg",
+"category":"Legume si Fructe",
+"priceBani":2399
 },
 {
 "id":"476ec004a49b",
@@ -360,14 +381,14 @@
 "name":"Mini pepene verde kg",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":699
+"priceBani":899
 },
 {
 "id":"f2fba98e6f16",
 "name":"Pepene galben Honey Dew",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":1199
+"priceBani":699
 },
 {
 "id":"26629fbfb5e6",
@@ -458,14 +479,14 @@
 "name":"Kiwi buc",
 "size":"1buc",
 "category":"Legume si Fructe",
-"priceBani":129
+"priceBani":99
 },
 {
 "id":"ca6ea6a18c0d",
 "name":"Kiwi caserola",
 "size":"1kg",
 "category":"Legume si Fructe",
-"priceBani":899
+"priceBani":1499
 },
 {
 "id":"842672272e39",
@@ -473,13 +494,6 @@
 "size":"1buc",
 "category":"Legume si Fructe",
 "priceBani":199
-},
-{
-"id":"378051b1b0a8",
-"name":"Kiwi rosu",
-"size":"3buc",
-"category":"Legume si Fructe",
-"priceBani":599
 },
 {
 "id":"3c362e0a6819",
@@ -517,13 +531,6 @@
 "priceBani":2999
 },
 {
-"id":"2dafee5891dd",
-"name":"Pitahaya",
-"size":"1buc",
-"category":"Legume si Fructe",
-"priceBani":2599
-},
-{
 "id":"cdf894e7d02e",
 "name":"Rodii",
 "size":"1buc",
@@ -535,7 +542,7 @@
 "name":"Afine 400g",
 "size":"400g",
 "category":"Legume si Fructe",
-"priceBani":2799
+"priceBani":2699
 },
 {
 "id":"bd038dc0dc5a",
@@ -556,7 +563,7 @@
 "name":"Capsune 250g",
 "size":"250g",
 "category":"Legume si Fructe",
-"priceBani":999
+"priceBani":1699
 },
 {
 "id":"d50887af2b2d",
@@ -605,7 +612,7 @@
 "name":"Castane",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":3699
+"priceBani":1499
 },
 {
 "id":"2cbe13231779",
@@ -647,7 +654,7 @@
 "name":"Salata Iceberg",
 "size":"1buc",
 "category":"Legume si Fructe",
-"priceBani":549
+"priceBani":799
 },
 {
 "id":"f501218e1f60",
@@ -668,21 +675,21 @@
 "name":"Salata Romana",
 "size":"1buc",
 "category":"Legume si Fructe",
-"priceBani":799
+"priceBani":499
 },
 {
 "id":"59db9b7a2d20",
 "name":"Salata romana mini 3 buc.",
 "size":"3buc",
 "category":"Legume si Fructe",
-"priceBani":499
+"priceBani":399
 },
 {
 "id":"9c742a63fce1",
 "name":"Salata verde",
 "size":"1buc",
 "category":"Legume si Fructe",
-"priceBani":349
+"priceBani":499
 },
 {
 "id":"e7423d41d2c7",
@@ -794,7 +801,7 @@
 "name":"Vinete",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":1199
+"priceBani":899
 },
 {
 "id":"cec91c3fe5ae",
@@ -808,14 +815,14 @@
 "name":"Bio rosii 500g",
 "size":"500g",
 "category":"Legume si Fructe",
-"priceBani":1299
+"priceBani":999
 },
 {
 "id":"e81bd1dad0ea",
 "name":"Bio rosii cherry",
 "size":"250g",
 "category":"Legume si Fructe",
-"priceBani":999
+"priceBani":899
 },
 {
 "id":"663a1e9f25c3",
@@ -857,7 +864,7 @@
 "name":"Rosii cherry dulci cu ciorchine",
 "size":"300g",
 "category":"Legume si Fructe",
-"priceBani":1299
+"priceBani":899
 },
 {
 "id":"5e2895c2b857",
@@ -948,14 +955,14 @@
 "name":"Ardei gras verde",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":1399
+"priceBani":1049
 },
 {
 "id":"6479468cb465",
 "name":"Ardei iute kg",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":1499
+"priceBani":1699
 },
 {
 "id":"82caf4eeed97",
@@ -976,7 +983,7 @@
 "name":"Ardei rosu Palermo",
 "size":"500g",
 "category":"Legume si Fructe",
-"priceBani":1499
+"priceBani":999
 },
 {
 "id":"b005f8eba688",
@@ -1053,7 +1060,7 @@
 "name":"Morcovi",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":229
+"priceBani":299
 },
 {
 "id":"90a019211a68",
@@ -1067,7 +1074,7 @@
 "name":"Morcovi punga 1kg",
 "size":"1kg",
 "category":"Legume si Fructe",
-"priceBani":449
+"priceBani":499
 },
 {
 "id":"2cda76303d70",
@@ -1144,7 +1151,7 @@
 "name":"Usturoi",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":1699
+"priceBani":1749
 },
 {
 "id":"ccc440a75b1a",
@@ -1235,7 +1242,7 @@
 "name":"Ciuperci Champignon albe",
 "size":"500g",
 "category":"Legume si Fructe",
-"priceBani":599
+"priceBani":899
 },
 {
 "id":"150de2af47f9",
@@ -1271,13 +1278,6 @@
 "size":"1buc",
 "category":"Legume si Fructe",
 "priceBani":699
-},
-{
-"id":"dab868a81737",
-"name":"Lemongrass 50g",
-"size":"50g",
-"category":"Legume si Fructe",
-"priceBani":999
 },
 {
 "id":"9380b09a227c",
@@ -1347,7 +1347,7 @@
 "name":"Cartofi albi",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":289
+"priceBani":259
 },
 {
 "id":"81d6c6e8e143",
@@ -1361,7 +1361,7 @@
 "name":"Cartofi albi sac 10kg",
 "size":"10kg",
 "category":"Legume si Fructe",
-"priceBani":1999
+"priceBani":1499
 },
 {
 "id":"d421f2940544",
@@ -1403,7 +1403,7 @@
 "name":"Cartofi rosii",
 "size":"3kg",
 "category":"Legume si Fructe",
-"priceBani":1599
+"priceBani":1649
 },
 {
 "id":"a5c8d3ba4a88",
@@ -1417,7 +1417,7 @@
 "name":"Cartofi spalati piure si gratinat",
 "size":"2,5kg",
 "category":"Legume si Fructe",
-"priceBani":2199
+"priceBani":1499
 },
 {
 "id":"cf0836777919",
@@ -1431,21 +1431,21 @@
 "name":"Ceapa Esalot 250g",
 "size":"250g",
 "category":"Legume si Fructe",
-"priceBani":299
+"priceBani":399
 },
 {
 "id":"adf77c407efc",
 "name":"Ceapa galbena",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":179
+"priceBani":229
 },
 {
 "id":"c225110c6a80",
 "name":"Ceapa galbena 5 kg",
 "size":"5kg",
 "category":"Legume si Fructe",
-"priceBani":1099
+"priceBani":1199
 },
 {
 "id":"b8091c043c54",
@@ -1459,7 +1459,7 @@
 "name":"Ceapa rosie",
 "size":"per kg",
 "category":"Legume si Fructe",
-"priceBani":299
+"priceBani":249
 },
 {
 "id":"6f56a96c98c3",
@@ -1672,6 +1672,13 @@
 "priceBani":899
 },
 {
+"id":"4a6e85111024",
+"name":"Cămara noastră Telemea veche maturata Sibiu IGP",
+"size":"400g",
+"category":"Branzeturi",
+"priceBani":3999
+},
+{
 "id":"341644238346",
 "name":"Cămara noastră Branza de oaie maturata 5L Horezu",
 "size":"250g",
@@ -1707,11 +1714,18 @@
 "priceBani":1499
 },
 {
+"id":"77f79117fe80",
+"name":"Branza Old Amsterdam sort.",
+"size":"per kg",
+"category":"Branzeturi",
+"priceBani":12900
+},
+{
 "id":"5de5d0599cf8",
 "name":"Pilos Cascaval",
 "size":"per kg",
 "category":"Branzeturi",
-"priceBani":2990
+"priceBani":4190
 },
 {
 "id":"189d04c7294d",
@@ -1768,6 +1782,13 @@
 "size":"400g",
 "category":"Branzeturi",
 "priceBani":1829
+},
+{
+"id":"983ca911a532",
+"name":"Milbona Selection Specialitati Branzeturi CH/FR",
+"size":"per kg",
+"category":"Branzeturi",
+"priceBani":12900
 },
 {
 "id":"bf860b253d1b",
@@ -1882,6 +1903,20 @@
 "priceBani":1599
 },
 {
+"id":"45ce060b28ed",
+"name":"Cămara noastră Telemea rasa vaca/oaie",
+"size":"200g",
+"category":"Branzeturi",
+"priceBani":999
+},
+{
+"id":"e4fbafaeb802",
+"name":"Cămara noastră Branza de vaci cu smantana 6%",
+"size":"1kg",
+"category":"Branzeturi",
+"priceBani":2199
+},
+{
 "id":"978433642d8a",
 "name":"Pilos Baton branza topita sort.",
 "size":"100g",
@@ -1973,13 +2008,6 @@
 "priceBani":1699
 },
 {
-"id":"7e4e38d53aca",
-"name":"Nautica Macrou afumat fara cap",
-"size":"per kg",
-"category":"Carne si peste",
-"priceBani":6990
-},
-{
 "id":"046de897a4bb",
 "name":"Cămara noastră Salata cu icre de stiuca Tulcea IGP",
 "size":"100g",
@@ -2005,14 +2033,14 @@
 "name":"Pikok Carne de porc cu ciolan",
 "size":"300g",
 "category":"Carne si peste",
-"priceBani":849
+"priceBani":1099
 },
 {
-"id":"416c2f5b3fb7",
-"name":"- Pulpe inferioare curcan",
+"id":"195ef2efe48d",
+"name":"- Muschiulet din piept de curcan",
 "size":"per kg",
 "category":"Carne si peste",
-"priceBani":2090
+"priceBani":6990
 },
 {
 "id":"dc1c5449bde4",
@@ -2027,6 +2055,13 @@
 "size":"500g",
 "category":"Carne si peste",
 "priceBani":1599
+},
+{
+"id":"ce44234b0260",
+"name":"- Mix aripa pulpa inferiora curcan",
+"size":"per kg",
+"category":"Carne si peste",
+"priceBani":1990
 },
 {
 "id":"5611638429c6",
@@ -2148,13 +2183,6 @@
 "priceBani":1050
 },
 {
-"id":"30c802bf8d0d",
-"name":"- Carne tocata de pui 70% porumb",
-"size":"500g",
-"category":"Carne si peste",
-"priceBani":1799
-},
-{
 "id":"420601e2e16e",
 "name":"- Carne tocata de pui",
 "size":"500g",
@@ -2216,13 +2244,6 @@
 "size":"per kg",
 "category":"Carne si peste",
 "priceBani":449
-},
-{
-"id":"a24c9e1d907e",
-"name":"- Piept de pui dezosat fara piele BIO",
-"size":"per kg",
-"category":"Carne si peste",
-"priceBani":9990
 },
 {
 "id":"9332d99cffec",
@@ -2316,13 +2337,6 @@
 "priceBani":1990
 },
 {
-"id":"fe238039aedf",
-"name":"- Pulpe pui sup. dezos. f. piele BIO",
-"size":"per kg",
-"category":"Carne si peste",
-"priceBani":8990
-},
-{
 "id":"4fefff628b32",
 "name":"- Pulpe pui superioare",
 "size":"700g",
@@ -2365,6 +2379,13 @@
 "priceBani":2190
 },
 {
+"id":"1d05984539fb",
+"name":"- Ceafa porc cu os feliata",
+"size":"per kg",
+"category":"Carne si peste",
+"priceBani":2990
+},
+{
 "id":"119c055518c2",
 "name":"- Cotlet de porc fara os",
 "size":"per kg",
@@ -2377,20 +2398,6 @@
 "size":"per kg",
 "category":"Carne si peste",
 "priceBani":3190
-},
-{
-"id":"a60e69d5cfc3",
-"name":"- Muschiulet de porc",
-"size":"per kg",
-"category":"Carne si peste",
-"priceBani":3990
-},
-{
-"id":"1bc730157a46",
-"name":"- Piept de porc, feliat, cu os",
-"size":"per kg",
-"category":"Carne si peste",
-"priceBani":2990
 },
 {
 "id":"c6146c8b8a78",
@@ -2484,11 +2491,11 @@
 "priceBani":2399
 },
 {
-"id":"95efe952e852",
-"name":"- Mici de porc",
-"size":"1kg",
+"id":"e4414df04a13",
+"name":"Mici mangalita-vita",
+"size":"500g",
 "category":"Carne si peste",
-"priceBani":1729
+"priceBani":2299
 },
 {
 "id":"feb7b78d5490",
@@ -2505,25 +2512,11 @@
 "priceBani":2499
 },
 {
-"id":"0fd649966ac1",
-"name":"- Piept de porc fara os feliat",
-"size":"per kg",
-"category":"Carne si peste",
-"priceBani":3250
-},
-{
 "id":"9cd2a9fe67d6",
 "name":"Cămara noastră Sorici/Urechi porc parlit",
 "size":"150g",
 "category":"Carne si peste",
 "priceBani":1099
-},
-{
-"id":"c761ec26070a",
-"name":"- Spata de porc fara os",
-"size":"per kg",
-"category":"Carne si peste",
-"priceBani":1890
 },
 {
 "id":"086f6f747930",
@@ -2596,32 +2589,11 @@
 "priceBani":1929
 },
 {
-"id":"be95ac951025",
-"name":"FRESH FISH TODAY Biban de mare eviscerat",
-"size":"per kg",
-"category":"Carne si peste",
-"priceBani":5990
-},
-{
 "id":"02884e2e0766",
 "name":"- Creveti prefierti 40/60",
 "size":"200g",
 "category":"Carne si peste",
 "priceBani":999
-},
-{
-"id":"a6100506ba4d",
-"name":"FRESH FISH TODAY Dorada proaspata eviscerata",
-"size":"per kg",
-"category":"Carne si peste",
-"priceBani":5790
-},
-{
-"id":"3dc24af332b5",
-"name":"Grillmeister File de somon cu condiment SK5",
-"size":"250g",
-"category":"Carne si peste",
-"priceBani":3299
 },
 {
 "id":"e98594990c68",
@@ -2631,25 +2603,18 @@
 "priceBani":6299
 },
 {
+"id":"f2038e414ff0",
+"name":"- Mukawa Sushi Set",
+"size":"326g",
+"category":"Carne si peste",
+"priceBani":2699
+},
+{
 "id":"07da0d28abdf",
 "name":"My Sushi Sushi Maki Snack",
 "size":"185g",
 "category":"Carne si peste",
-"priceBani":1099
-},
-{
-"id":"07847c5e39a9",
-"name":"My Sushi Prestige Mix",
-"size":"227g",
-"category":"Carne si peste",
-"priceBani":2299
-},
-{
-"id":"13f87bff9c07",
-"name":"FRESH FISH TODAY Pastrav curcubeu proaspat eviscerat",
-"size":"per kg",
-"category":"Carne si peste",
-"priceBani":3290
+"priceBani":1499
 },
 {
 "id":"6064edb55328",
@@ -2666,6 +2631,13 @@
 "priceBani":269
 },
 {
+"id":"b0f35a8df571",
+"name":"Boromir Faina pentru Cozonac",
+"size":"1kg",
+"category":"Cereale",
+"priceBani":299
+},
+{
 "id":"cff9f54856e4",
 "name":"Panzani Malai prefiert express",
 "size":"500g",
@@ -2680,11 +2652,18 @@
 "priceBani":149
 },
 {
+"id":"b60566ff105d",
+"name":"Furnicuta Susan",
+"size":"200g",
+"category":"Cereale",
+"priceBani":435
+},
+{
 "id":"a2259926947d",
 "name":"Belbake Pesmet",
 "size":"500g",
 "category":"Cereale",
-"priceBani":349
+"priceBani":429
 },
 {
 "id":"386c9f187d68",
@@ -2866,7 +2845,7 @@
 "name":"Deluxe Tagliatelle diverse sortimente",
 "size":"500g",
 "category":"Cereale",
-"priceBani":1289
+"priceBani":949
 },
 {
 "id":"a68ffd4028b0",
@@ -3020,14 +2999,14 @@
 "name":"Deluxe Profiterol cu fistic",
 "size":"500g",
 "category":"Congelate",
-"priceBani":2999
+"priceBani":1899
 },
 {
 "id":"7e847d0efe23",
 "name":"Confiserie Firenze Strudel cu mere",
 "size":"600g",
 "category":"Congelate",
-"priceBani":1499
+"priceBani":999
 },
 {
 "id":"29cd108393df",
@@ -3097,7 +3076,7 @@
 "name":"- Fructe congelate sort.",
 "size":"750g",
 "category":"Congelate",
-"priceBani":1599
+"priceBani":1429
 },
 {
 "id":"b20cf40740a5",
@@ -3965,7 +3944,7 @@
 "name":"Baroni Pate de porc",
 "size":"200g",
 "category":"Conserve",
-"priceBani":239
+"priceBani":189
 },
 {
 "id":"a7a57aabde15",
@@ -4070,7 +4049,7 @@
 "name":"Cămara noastră Bulion 18 Brix",
 "size":"750g",
 "category":"Conserve",
-"priceBani":549
+"priceBani":759
 },
 {
 "id":"be8450bee034",
@@ -4105,7 +4084,7 @@
 "name":"Freshona Fasole alba, bob lung ATG 240g",
 "size":"425ml",
 "category":"Conserve",
-"priceBani":259
+"priceBani":359
 },
 {
 "id":"192cfebe4e79",
@@ -4147,7 +4126,7 @@
 "name":"Freshona Mazare foarte fina ATG: 280g",
 "size":"425ml",
 "category":"Conserve",
-"priceBani":329
+"priceBani":439
 },
 {
 "id":"040b4df81252",
@@ -4378,7 +4357,7 @@
 "name":"Baresa Masline negre fara samburi ATG:480g",
 "size":"996ml",
 "category":"Conserve",
-"priceBani":1299
+"priceBani":1599
 },
 {
 "id":"ad2d1851a62e",
@@ -4595,7 +4574,7 @@
 "name":"Sondey Biscuiti digestivi",
 "size":"400g",
 "category":"Dulciuri si snackuri",
-"priceBani":549
+"priceBani":799
 },
 {
 "id":"a749a0df1e4e",
@@ -5340,13 +5319,6 @@
 "priceBani":1099
 },
 {
-"id":"effec62ba98d",
-"name":"Alesto Arahide prajite si sarate",
-"size":"250g",
-"category":"Dulciuri si snackuri",
-"priceBani":559
-},
-{
 "id":"43f2935aedd6",
 "name":"Alesto Arahide in coaja",
 "size":"500g",
@@ -5452,6 +5424,13 @@
 "priceBani":1799
 },
 {
+"id":"4bad8274616a",
+"name":"Belbake Fulgi de nuca de cocos",
+"size":"250g",
+"category":"Dulciuri si snackuri",
+"priceBani":799
+},
+{
 "id":"46e278d3016f",
 "name":"Furnicuta Mix seminte",
 "size":"200g",
@@ -5484,7 +5463,7 @@
 "name":"Belbake Miez de nuca macinat/tocat",
 "size":"220g",
 "category":"Dulciuri si snackuri",
-"priceBani":999
+"priceBani":1499
 },
 {
 "id":"d97815188850",
@@ -5527,6 +5506,20 @@
 "size":"125g",
 "category":"Dulciuri si snackuri",
 "priceBani":1899
+},
+{
+"id":"a02857d9ab1b",
+"name":"Orlando's Stafide aurii aroma port.",
+"size":"100g",
+"category":"Dulciuri si snackuri",
+"priceBani":549
+},
+{
+"id":"7daf624f4fd2",
+"name":"Orlando's Stafide brune",
+"size":"250g",
+"category":"Dulciuri si snackuri",
+"priceBani":699
 },
 {
 "id":"67734dc64a14",
@@ -7318,14 +7311,14 @@
 "name":"Kania Sos de maioneza 6% ou",
 "size":"400ml",
 "category":"Ketchup, mustar, sosuri",
-"priceBani":749
+"priceBani":979
 },
 {
 "id":"96b44d1a8c7c",
 "name":"Kania Hrean sort.",
 "size":"185g,190g",
 "category":"Ketchup, mustar, sosuri",
-"priceBani":519
+"priceBani":399
 },
 {
 "id":"a9024572c77d",
@@ -7346,14 +7339,14 @@
 "name":"Kania Mustar sort. I",
 "size":"300g",
 "category":"Ketchup, mustar, sosuri",
-"priceBani":299
+"priceBani":365
 },
 {
 "id":"3c3fc6bef1d4",
 "name":"Kania Mustar sort. II",
 "size":"300g",
 "category":"Ketchup, mustar, sosuri",
-"priceBani":299
+"priceBani":365
 },
 {
 "id":"8d005587daa7",
@@ -7451,7 +7444,7 @@
 "name":"Pilos Iaurt natur in stil grecesc, gr.10%",
 "size":"1kg",
 "category":"Lactate",
-"priceBani":1249
+"priceBani":1219
 },
 {
 "id":"b2812806e680",
@@ -7703,7 +7696,7 @@
 "name":"Pilos Iaurt de fructe 3,5% gras.",
 "size":"400g",
 "category":"Lactate",
-"priceBani":399
+"priceBani":499
 },
 {
 "id":"1bc159b46d35",
@@ -7927,7 +7920,7 @@
 "name":"Pilos Kefir 1,5%",
 "size":"1kg",
 "category":"Lactate",
-"priceBani":479
+"priceBani":609
 },
 {
 "id":"64162e95f0ab",
@@ -7979,13 +7972,6 @@
 "priceBani":1199
 },
 {
-"id":"f8ae6300c589",
-"name":"Pilos Lapte fara lactoza 2,8% ESL",
-"size":"1l",
-"category":"Lactate",
-"priceBani":749
-},
-{
 "id":"396219a5a59a",
 "name":"Cămara noastră Lapte integral vaca min. 3,6% gras.",
 "size":"1l",
@@ -8018,7 +8004,7 @@
 "name":"Pilos Lapte proaspat 3,5%",
 "size":"1,5l",
 "category":"Lactate",
-"priceBani":749
+"priceBani":979
 },
 {
 "id":"0ce2e9ae9742",
@@ -8270,7 +8256,7 @@
 "name":"Baroni Salam de vara",
 "size":"500g",
 "category":"Mezeluri",
-"priceBani":1249
+"priceBani":1049
 },
 {
 "id":"0e201116193e",
@@ -8354,7 +8340,7 @@
 "name":"Pikok Toba cu limba",
 "size":"400g",
 "category":"Mezeluri",
-"priceBani":899
+"priceBani":1149
 },
 {
 "id":"1a4bbd6c32c0",
@@ -8760,7 +8746,7 @@
 "name":"Dulano Salam nobil feliat",
 "size":"150g",
 "category":"Mezeluri",
-"priceBani":899
+"priceBani":699
 },
 {
 "id":"d8b5e9226334",
@@ -8879,7 +8865,7 @@
 "name":"Pikok Bacon de porc",
 "size":"300g",
 "category":"Mezeluri",
-"priceBani":1099
+"priceBani":1319
 },
 {
 "id":"99c111d7e415",
@@ -9040,7 +9026,7 @@
 "name":"Cămara noastră Muschi tiganesc feliat",
 "size":"150g",
 "category":"Mezeluri",
-"priceBani":949
+"priceBani":749
 },
 {
 "id":"3ce6fabaf886",
@@ -9061,7 +9047,7 @@
 "name":"Pikok Sunca de porc feliata",
 "size":"200g",
 "category":"Mezeluri",
-"priceBani":699
+"priceBani":579
 },
 {
 "id":"85961d339fa4",
@@ -9106,6 +9092,13 @@
 "priceBani":519
 },
 {
+"id":"ac22f0d71beb",
+"name":"Dulano Sunca din pulpa intreaga de porc",
+"size":"per kg",
+"category":"Mezeluri",
+"priceBani":8290
+},
+{
 "id":"a4a74b7bb8b1",
 "name":"chef select Cheeseburger porc",
 "size":"320g",
@@ -9117,7 +9110,7 @@
 "name":"Dulano Minisalami Classic",
 "size":"2x25-g",
 "category":"Mezeluri",
-"priceBani":519
+"priceBani":499
 },
 {
 "id":"4ba9649e5b03",
@@ -9299,7 +9292,7 @@
 "name":"Deluxe Crema de fistic",
 "size":"190g",
 "category":"Miere, dulceturi si alte creme",
-"priceBani":1499
+"priceBani":999
 },
 {
 "id":"6fbc13af6fc2",
@@ -9418,7 +9411,7 @@
 "name":"Unilever Delikat Bors Magic leg. ciorba6962",
 "size":"65g",
 "category":"Mirodenii si condimente",
-"priceBani":359
+"priceBani":329
 },
 {
 "id":"0dd0bade1819",
@@ -9523,7 +9516,7 @@
 "name":"- 30 Oua M Sol",
 "size":"30buc",
 "category":"Oua",
-"priceBani":1999
+"priceBani":2999
 },
 {
 "id":"ccca6acc72c7",
@@ -9782,7 +9775,7 @@
 "name":"Tastino Cozonac cu nuca",
 "size":"600g",
 "category":"Paine si patiserie",
-"priceBani":1799
+"priceBani":1299
 },
 {
 "id":"140f59ff02e7",
@@ -9985,7 +9978,7 @@
 "name":"Paine Durum",
 "size":"400g",
 "category":"Paine si patiserie",
-"priceBani":449
+"priceBani":699
 },
 {
 "id":"d80f1043dbcb",
@@ -9999,7 +9992,7 @@
 "name":"- Paine multicereale",
 "size":"400g",
 "category":"Paine si patiserie",
-"priceBani":469
+"priceBani":349
 },
 {
 "id":"5d2a3e5f0ba6",
@@ -10020,7 +10013,7 @@
 "name":"Bagel",
 "size":"220g",
 "category":"Paine si patiserie",
-"priceBani":999
+"priceBani":799
 },
 {
 "id":"731f8801966d",
@@ -10202,7 +10195,7 @@
 "name":"Gogoasa glazura ciocolata",
 "size":"53g",
 "category":"Paine si patiserie",
-"priceBani":139
+"priceBani":179
 },
 {
 "id":"89f2e9a1c71b",
@@ -10216,7 +10209,7 @@
 "name":"Gogoasa Oreo cu umplutura",
 "size":"73g",
 "category":"Paine si patiserie",
-"priceBani":399
+"priceBani":279
 },
 {
 "id":"087aed0734c5",
@@ -10265,7 +10258,7 @@
 "name":"- Rulou cu mere",
 "size":"150g",
 "category":"Paine si patiserie",
-"priceBani":199
+"priceBani":299
 },
 {
 "id":"95bee433f195",
@@ -10419,7 +10412,7 @@
 "name":"Barilla Barilla Spaghete no.5",
 "size":"500g",
 "category":"Paste fainoase",
-"priceBani":539
+"priceBani":469
 },
 {
 "id":"f3feff71a8ad",
@@ -10485,11 +10478,25 @@
 "priceBani":499
 },
 {
+"id":"4d4ee25f546d",
+"name":"Tiradell Penne Rigatte",
+"size":"500g",
+"category":"Paste fainoase",
+"priceBani":249
+},
+{
 "id":"94b51f24a5a7",
 "name":"Combino Penne Rigatte grau dur",
 "size":"500g",
 "category":"Paste fainoase",
 "priceBani":379
+},
+{
+"id":"d1c1d9a4288a",
+"name":"Tiradell Scoici cu ou",
+"size":"400g",
+"category":"Paste fainoase",
+"priceBani":469
 },
 {
 "id":"513034cc2949",
@@ -10672,6 +10679,13 @@
 "size":"1l",
 "category":"Proaspete",
 "priceBani":1099
+},
+{
+"id":"e2107fa7ee5f",
+"name":"Solevita Smoothie High Protein sort.",
+"size":"330ml",
+"category":"Proaspete",
+"priceBani":899
 },
 {
 "id":"54f57404caf3",
@@ -10909,7 +10923,7 @@
 "name":"chef select Aluat patiserie",
 "size":"275g",
 "category":"Proaspete",
-"priceBani":379
+"priceBani":485
 },
 {
 "id":"6e2e53dc8eb3",
@@ -11143,11 +11157,11 @@
 "priceBani":1399
 },
 {
-"id":"70efcc028f51",
-"name":"chef select Ecler frisca",
-"size":"2x110g",
+"id":"6b7a21ade0dd",
+"name":"Deluxe Ecler cu crema de vanilie",
+"size":"95g",
 "category":"Proaspete",
-"priceBani":1199
+"priceBani":1299
 },
 {
 "id":"524dcf6c4702",
@@ -11322,7 +11336,7 @@
 "name":"Zahar Bod",
 "size":"1kg",
 "category":"Produse de baza",
-"priceBani":419
+"priceBani":449
 },
 {
 "id":"367c6993d36d",
@@ -11416,13 +11430,6 @@
 "priceBani":699
 },
 {
-"id":"dfe87e93fb0d",
-"name":"Golden Sun Orez bob lung",
-"size":"1kg",
-"category":"Produse de baza",
-"priceBani":469
-},
-{
 "id":"475017abb391",
 "name":"Golden Sun Orez bob rotund",
 "size":"1kg",
@@ -11463,13 +11470,6 @@
 "size":"1kg",
 "category":"Produse de baza",
 "priceBani":949
-},
-{
-"id":"d62a9841533a",
-"name":"Campo Largo Arpacas",
-"size":"1kg",
-"category":"Produse de baza",
-"priceBani":349
 },
 {
 "id":"cf2a9a39e5d6",
@@ -11539,7 +11539,7 @@
 "name":"Kania Baza pentru supe si sosuri sort.",
 "size":"400ml",
 "category":"Supe si baze pentru supe",
-"priceBani":899
+"priceBani":599
 },
 {
 "id":"938880519d8e",
@@ -11763,7 +11763,7 @@
 "name":"Unirea, Margarina, 60% grasime",
 "size":"250g",
 "category":"Ulei, unt, margarina",
-"priceBani":425
+"priceBani":609
 },
 {
 "id":"c12635cec6da",
